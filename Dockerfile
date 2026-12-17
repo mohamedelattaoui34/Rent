@@ -49,7 +49,11 @@ RUN setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/frankenphp \
 ENV PORT=80 \
     APP_ENV=production \
     APP_DEBUG=false \
-    LOG_CHANNEL=stderr
+    LOG_CHANNEL=stderr \
+    DB_CONNECTION=mysql \
+    CACHE_STORE=array \
+    SESSION_DRIVER=database \
+    QUEUE_CONNECTION=sync
 
 USER www-data
 
